@@ -3,16 +3,16 @@
  "family": "GBR",
  "best_params": {
   "loss": "huber",
-  "alpha": 0.08172620797104373,
-  "n_estimators": 300,
-  "learning_rate": 0.15581514181761685,
-  "max_depth": 3,
-  "min_samples_leaf": 12,
-  "subsample": 0.825678039769285,
-  "max_features": 0.5
+  "alpha": 0.10054589931423646,
+  "n_estimators": 136,
+  "learning_rate": 0.24140414073252245,
+  "max_depth": 4,
+  "min_samples_leaf": 8,
+  "subsample": 0.8956347233432584,
+  "max_features": null
  },
- "best_value": 0.6057038261022442,
+ "best_value": 0.5817929996394614,
  "n_trials": 100,
- "seconds": 213.4,
- "fingerprint": "a4f2a5190aff01b65938d66e81bdb3b7"
+ "seconds": 122.2,
+ "fingerprint": "4e2c2697038c8b38bebbf0a8e02ec562"
 }

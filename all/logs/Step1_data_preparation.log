@@ -4,52 +4,19 @@ samples: 150 | curves: 150
 metal: all | removed samples: [37] | samples used: 149
 complete curves: 127 | incomplete curves: 22
 train: 101  test: 26
-[C_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_XGBR] trial 10/100   best CV objective = 0.6377   (18 s)
-   [C_XGBR] trial 20/100   best CV objective = 0.6436   (39 s)
-   [C_XGBR] trial 30/100   best CV objective = 0.6541   (61 s)
-   [C_XGBR] trial 40/100   best CV objective = 0.6705   (84 s)
-   [C_XGBR] trial 50/100   best CV objective = 0.6705   (110 s)
-   [C_XGBR] trial 60/100   best CV objective = 0.6705   (134 s)
-   [C_XGBR] trial 70/100   best CV objective = 0.6705   (158 s)
-   [C_XGBR] trial 80/100   best CV objective = 0.6705   (183 s)
-   [C_XGBR] trial 90/100   best CV objective = 0.6705   (209 s)
-   [C_XGBR] trial 100/100   best CV objective = 0.6705   (232 s)
-[C_XGBR] best CV objective = 0.6705   params = {'n_estimators': 616, 'learning_rate': 0.007645456348615853, 'max_depth': 8, 'min_child_weight': 4, 'subsample': 0.6921012311573507, 'colsample_bytree': 0.2568395172692095, 'reg_alpha': 0.14982632102408022, 'reg_lambda': 0.5323853661603547}
+[C_XGBR] tuning result loaded from tuning/C_XGBR.json  (CV objective 0.6705)
 --- XGBR  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  0.933
 test : R2 score for predicting C80,C85,C90,C100 =  0.678
 CV   : R2 score for predicting C80,C85,C90,C100 =  0.665   (pooled out-of-fold, repeated 5-fold)
        classic cv5 (mean of 5 fold-R2, only for comparison) = 0.68 |  gap train-CV = 0.268
-[C_GBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_GBR] trial 10/100   best CV objective = 0.7227   (116 s)
-   [C_GBR] trial 20/100   best CV objective = 0.7227   (209 s)
-   [C_GBR] trial 30/100   best CV objective = 0.7373   (313 s)
-   [C_GBR] trial 40/100   best CV objective = 0.7388   (469 s)
-   [C_GBR] trial 50/100   best CV objective = 0.7388   (677 s)
-   [C_GBR] trial 60/100   best CV objective = 0.7415   (846 s)
-   [C_GBR] trial 70/100   best CV objective = 0.7415   (1011 s)
-   [C_GBR] trial 80/100   best CV objective = 0.7436   (1165 s)
-   [C_GBR] trial 90/100   best CV objective = 0.7436   (1328 s)
-   [C_GBR] trial 100/100   best CV objective = 0.7436   (1476 s)
-[C_GBR] best CV objective = 0.7436   params = {'loss': 'huber', 'alpha': 0.7729996339819022, 'n_estimators': 571, 'learning_rate': 0.05651261384763738, 'max_depth': 1, 'min_samples_leaf': 1, 'subsample': 0.9259201729843761}
+[C_GBR] tuning result loaded from tuning/C_GBR.json  (CV objective 0.7436)
 --- GBR  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  0.834
 test : R2 score for predicting C80,C85,C90,C100 =  0.983
 CV   : R2 score for predicting C80,C85,C90,C100 =  0.743   (pooled out-of-fold, repeated 5-fold)
        classic cv5 (mean of 5 fold-R2, only for comparison) = 0.813 |  gap train-CV = 0.091
-[C_RF] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_RF] trial 10/100   best CV objective = 0.6945   (115 s)
-   [C_RF] trial 20/100   best CV objective = 0.6945   (262 s)
-   [C_RF] trial 30/100   best CV objective = 0.6975   (425 s)
-   [C_RF] trial 40/100   best CV objective = 0.6975   (627 s)
-   [C_RF] trial 50/100   best CV objective = 0.6986   (778 s)
-   [C_RF] trial 60/100   best CV objective = 0.7009   (872 s)
-   [C_RF] trial 70/100   best CV objective = 0.7010   (973 s)
-   [C_RF] trial 80/100   best CV objective = 0.7010   (1072 s)
-   [C_RF] trial 90/100   best CV objective = 0.7014   (1169 s)
-   [C_RF] trial 100/100   best CV objective = 0.7016   (1257 s)
-[C_RF] best CV objective = 0.7016   params = {'n_estimators': 301, 'max_depth': 6, 'min_samples_leaf': 2, 'min_samples_split': 4, 'max_features': 0.3, 'bootstrap': True}
+[C_RF] tuning result loaded from tuning/C_RF.json  (CV objective 0.7016)
 --- RF  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  0.912
 test : R2 score for predicting C80,C85,C90,C100 =  0.777
@@ -61,6 +28,7 @@ GBR      0.834    0.983  0.743         0.091           0.813    947.586   505.32
 RF       0.912    0.777  0.683         0.229           0.744   1204.818  1249.981  2386.782
 
 Model used to complete the incomplete curves (and reported as the Step-1 model): GBR
+Step-1 time order enforced: curves corrected = 4 of 22 | rows: [np.int64(0), np.int64(11), np.int64(13), np.int64(16)]
 datapoint=  0 | no=  1 | dose-response: [  1.688 273.903] | Gompertz: [268.301 218.663]
 datapoint=  1 | no=  2 | dose-response: [   3.866 1885.908] | Gompertz: [ 749.893 1609.155]
 datapoint=  2 | no=  3 | dose-response: [  2.165 582.503] | Gompertz: [411.388 464.211]
@@ -188,7 +156,7 @@ datapoint=  123 | no=  147 | dose-response: [5.313000e+00 1.177624e+04] | Gomper
 datapoint=  124 | no=  148 | dose-response: [ 1.202 76.483] | Gompertz: [142.956  49.088]
 datapoint=  125 | no=  149 | dose-response: [  1.135 233.703] | Gompertz: [551.383 106.061]
 datapoint=  126 | no=  150 | dose-response: [  1.193 720.1  ] | Gompertz: [1170.769  505.02 ]
-datapoint=  127 | no=  6 | dose-response: [   3.238 1353.971] | Gompertz: [ 647.997 1134.776]
+datapoint=  127 | no=  6 | dose-response: [   3.489 1402.394] | Gompertz: [ 632.602 1178.456]
 datapoint=  128 | no=  8 | dose-response: [  2.676 824.104] | Gompertz: [488.754 670.106]
 datapoint=  129 | no=  51 | dose-response: [ 1.369 38.597] | Gompertz: [21.61  35.761]
 datapoint=  130 | no=  52 | dose-response: [ 1.348 45.038] | Gompertz: [32.    40.503]
@@ -199,12 +167,12 @@ datapoint=  134 | no=  56 | dose-response: [ 2.128 33.399] | Gompertz: [20.493 2
 datapoint=  135 | no=  58 | dose-response: [ 2.358 79.684] | Gompertz: [56.055 62.282]
 datapoint=  136 | no=  59 | dose-response: [ 2.009 31.136] | Gompertz: [22.646 25.438]
 datapoint=  137 | no=  60 | dose-response: [   2.65  2152.788] | Gompertz: [1093.953 1826.111]
-datapoint=  138 | no=  63 | dose-response: [ 1.621 87.351] | Gompertz: [78.654 71.283]
+datapoint=  138 | no=  63 | dose-response: [ 1.663 95.249] | Gompertz: [85.73  77.382]
 datapoint=  139 | no=  75 | dose-response: [  4.433 264.851] | Gompertz: [ 87.013 233.755]
-datapoint=  140 | no=  76 | dose-response: [  3.988 358.025] | Gompertz: [130.236 313.258]
+datapoint=  140 | no=  76 | dose-response: [  4.167 357.013] | Gompertz: [125.102 313.244]
 datapoint=  141 | no=  100 | dose-response: [1.4633000e+01 4.3976385e+04] | Gompertz: [ 4281.649 42131.038]
 datapoint=  142 | no=  105 | dose-response: [3.311000e+00 5.063797e+03] | Gompertz: [2297.463 4295.098]
-datapoint=  143 | no=  108 | dose-response: [   4.855 1103.921] | Gompertz: [326.127 985.4  ]
+datapoint=  143 | no=  108 | dose-response: [   4.719 1172.233] | Gompertz: [ 365.229 1037.651]
 datapoint=  144 | no=  109 | dose-response: [ 1.637 92.916] | Gompertz: [74.779 77.928]
 datapoint=  145 | no=  110 | dose-response: [  1.536 107.07 ] | Gompertz: [109.961  86.135]
 datapoint=  146 | no=  112 | dose-response: [ 1.591 79.123] | Gompertz: [66.286 66.033]

@@ -9,8 +9,8 @@
   "max_features": "sqrt",
   "bootstrap": false
  },
- "best_value": 0.5308361025182554,
+ "best_value": 0.53084393030452,
  "n_trials": 100,
- "seconds": 154.2,
- "fingerprint": "c85e865987a375c2c2e565c22b2ea0bb"
+ "seconds": 156.7,
+ "fingerprint": "bba3c285864779fceae3d9d3fddcec0f"
 }

@@ -31,29 +31,39 @@ def tD(C, a, b): return b * (C / (1 - C)) ** (1 / a)
 
 
 def sample_table(folder):
-    """completeness (last C >= 0.9) and metal of every sample, in the order used by the notebooks (complete first)"""
+    """completeness (last C >= 0.9), metal and T0 (time at C/C0 = 1/e of the raw curve) of every sample, in the row order of Chains_predictions.csv:
+    Step 1 sorts the final dataframe by the experiment number 'no', so row i = the i-th remaining experiment in the order of 'no'."""
     f = sorted(glob.glob(os.path.join(folder, 'semifinal*_filled.xlsx')))[0]
     metal = os.path.basename(f).replace('semifinal', '').split('_')[0]
     s1 = pd.read_excel(f, sheet_name='Sheet1'); s1.insert(0, 'no', range(1, len(s1) + 1))
     s2 = pd.read_excel(f, sheet_name='Sheet2', header=None)
-    last = []
+    last, t0 = [], []
     for i in range(s2.shape[1] // 2):
-        c = s2.iloc[:, 2 * i + 1].dropna()
-        last.append(float(c.iloc[-1]))
+        d = s2.iloc[:, [2 * i, 2 * i + 1]].dropna().astype(float).values
+        if d[0, 0] > 0: d = np.vstack([[0, 0], d])
+        last.append(float(d[-1, 1]))
+        t0.append(float(np.interp(np.exp(-1), d[:, 1], d[:, 0])) if d[-1, 1] > np.exp(-1) else np.nan)
     s1['complete'] = np.array(last) >= 0.9
+    s1['T0'] = t0
     s1 = s1[~s1.no.isin(DROP.get(metal, []))]
-    s1['sort'] = (~s1.complete).astype(int)
-    s1 = s1.sort_values(['sort', 'no'], ignore_index=True)
+    s1 = s1.sort_values('no', ignore_index=True)          # the order of the rows in Chains_predictions.csv
     if 'metal_type' in s1.columns:
         s1['metal'] = s1.metal_type.map(lambda v: 'Cd' if abs(v - 1.69) < 1e-6 else 'Pb')
     else:
         s1['metal'] = metal.upper()[:2].replace('CD', 'Cd').replace('PB', 'Pb')
-    return s1[['no', 'complete', 'metal']]
+    return s1[['no', 'complete', 'metal', 'T0']]
 
 
 def per_curve(P, S):
     chains = sorted({c.split('_', 1)[1] for c in P.columns if c.startswith('T_')})
     P = P.merge(S, left_on='row', right_index=True)
+    # safety check of the row alignment: the true T of a row must be close to the time at which the RAW curve of that experiment reaches 1/e
+    ok = P.dropna(subset=['T0'])
+    ok = ok[ok['T'] > 0]
+    med = float(np.median(np.abs(ok['T0'] - ok['T']) / ok['T']))
+    print(f'  [row-alignment check] median |T0(raw curve) - T(fit)| / T = {med:.3f}', '(OK)' if med < 0.25 else '(WARNING: rows do not match the experiments!)')
+    if med >= 0.25:
+        raise SystemExit('row alignment check failed')
     rows = []
     for ch in chains:
         for _, r in P.iterrows():

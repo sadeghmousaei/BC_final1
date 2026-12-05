@@ -4,52 +4,19 @@ samples: 85 | curves: 85
 metal: cd | removed samples: [37] | samples used: 84
 complete curves: 70 | incomplete curves: 14
 train: 56  test: 14
-[C_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_XGBR] trial 10/100   best CV objective = 0.5727   (17 s)
-   [C_XGBR] trial 20/100   best CV objective = 0.5727   (30 s)
-   [C_XGBR] trial 30/100   best CV objective = 0.5727   (47 s)
-   [C_XGBR] trial 40/100   best CV objective = 0.5727   (65 s)
-   [C_XGBR] trial 50/100   best CV objective = 0.5727   (83 s)
-   [C_XGBR] trial 60/100   best CV objective = 0.5727   (103 s)
-   [C_XGBR] trial 70/100   best CV objective = 0.5727   (123 s)
-   [C_XGBR] trial 80/100   best CV objective = 0.5727   (142 s)
-   [C_XGBR] trial 90/100   best CV objective = 0.5727   (163 s)
-   [C_XGBR] trial 100/100   best CV objective = 0.5727   (184 s)
-[C_XGBR] best CV objective = 0.5727   params = {'n_estimators': 363, 'learning_rate': 0.0688575403423701, 'max_depth': 4, 'min_child_weight': 3, 'subsample': 0.7350694697603276, 'colsample_bytree': 0.28483780953999827, 'reg_alpha': 0.3712878335940832, 'reg_lambda': 0.2130698993229616}
+[C_XGBR] tuning result loaded from tuning/C_XGBR.json  (CV objective 0.5727)
 --- XGBR  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  1.0
 test : R2 score for predicting C80,C85,C90,C100 =  0.385
 CV   : R2 score for predicting C80,C85,C90,C100 =  0.539   (pooled out-of-fold, repeated 5-fold)
        classic cv5 (mean of 5 fold-R2, only for comparison) = 0.669 |  gap train-CV = 0.461
-[C_GBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_GBR] trial 10/100   best CV objective = 0.5654   (101 s)
-   [C_GBR] trial 20/100   best CV objective = 0.5654   (172 s)
-   [C_GBR] trial 30/100   best CV objective = 0.5822   (341 s)
-   [C_GBR] trial 40/100   best CV objective = 0.5916   (584 s)
-   [C_GBR] trial 50/100   best CV objective = 0.5962   (828 s)
-   [C_GBR] trial 60/100   best CV objective = 0.5977   (1055 s)
-   [C_GBR] trial 70/100   best CV objective = 0.6027   (1257 s)
-   [C_GBR] trial 80/100   best CV objective = 0.6094   (1434 s)
-   [C_GBR] trial 90/100   best CV objective = 0.6135   (1644 s)
-   [C_GBR] trial 100/100   best CV objective = 0.6135   (1842 s)
-[C_GBR] best CV objective = 0.6135   params = {'loss': 'huber', 'alpha': 0.6807299755058016, 'n_estimators': 547, 'learning_rate': 0.02785623742155635, 'max_depth': 2, 'min_samples_leaf': 1, 'subsample': 0.6990129712815718}
+[C_GBR] tuning result loaded from tuning/C_GBR.json  (CV objective 0.6135)
 --- GBR  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  0.903
 test : R2 score for predicting C80,C85,C90,C100 =  0.493
 CV   : R2 score for predicting C80,C85,C90,C100 =  0.593   (pooled out-of-fold, repeated 5-fold)
        classic cv5 (mean of 5 fold-R2, only for comparison) = 0.738 |  gap train-CV = 0.31
-[C_RF] Bayesian optimisation (Optuna TPE): 100 trials
-   [C_RF] trial 10/100   best CV objective = 0.5082   (103 s)
-   [C_RF] trial 20/100   best CV objective = 0.5175   (237 s)
-   [C_RF] trial 30/100   best CV objective = 0.5329   (416 s)
-   [C_RF] trial 40/100   best CV objective = 0.5420   (540 s)
-   [C_RF] trial 50/100   best CV objective = 0.5564   (629 s)
-   [C_RF] trial 60/100   best CV objective = 0.5575   (700 s)
-   [C_RF] trial 70/100   best CV objective = 0.5575   (772 s)
-   [C_RF] trial 80/100   best CV objective = 0.5575   (852 s)
-   [C_RF] trial 90/100   best CV objective = 0.5623   (921 s)
-   [C_RF] trial 100/100   best CV objective = 0.5626   (968 s)
-[C_RF] best CV objective = 0.5626   params = {'n_estimators': 188, 'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 4, 'max_features': 'sqrt', 'bootstrap': True}
+[C_RF] tuning result loaded from tuning/C_RF.json  (CV objective 0.5626)
 --- RF  (C80,C85,C90,C100)
 train: R2 score for predicting C80,C85,C90,C100 =  0.852
 test : R2 score for predicting C80,C85,C90,C100 =  0.526
@@ -61,6 +28,7 @@ GBR      0.903    0.493  0.593         0.310           0.738     63.343   520.28
 RF       0.852    0.526  0.521         0.331           0.631    146.160   549.420  282.733
 
 Model used to complete the incomplete curves (and reported as the Step-1 model): GBR
+Step-1 time order enforced: curves corrected = 6 of 14 | rows: [np.int64(2), np.int64(5), np.int64(10), np.int64(11), np.int64(12), np.int64(13)]
 datapoint=  0 | no=  1 | dose-response: [  1.688 273.903] | Gompertz: [268.301 218.663]
 datapoint=  1 | no=  2 | dose-response: [   3.866 1885.908] | Gompertz: [ 749.893 1609.155]
 datapoint=  2 | no=  3 | dose-response: [  2.165 582.503] | Gompertz: [411.388 464.211]
