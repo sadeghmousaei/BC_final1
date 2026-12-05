@@ -2,15 +2,15 @@
  "tag": "a_RF",
  "family": "RF",
  "best_params": {
-  "n_estimators": 188,
-  "max_depth": null,
-  "min_samples_leaf": 1,
-  "min_samples_split": 4,
+  "n_estimators": 916,
+  "max_depth": 12,
+  "min_samples_leaf": 24,
+  "min_samples_split": 2,
   "max_features": "sqrt",
   "bootstrap": false
  },
- "best_value": 0.29290180868958426,
+ "best_value": -0.043399405976945915,
  "n_trials": 100,
- "seconds": 161.9,
- "fingerprint": "71d150854c104de864f9c58a619a26f7"
+ "seconds": 361.6,
+ "fingerprint": "8182bc59284efaccd44a48a6d849a517"
 }

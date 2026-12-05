@@ -2,118 +2,118 @@ train/test split: 80 / 20 |  Optuna trials per model: 100 |  models: ['XGBR', 'G
 samples: 84 | Step-1 model: GBR
 train: 67  test: 17
 [T_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [T_XGBR] trial 10/100   best CV objective = 0.3840   (11 s)
-   [T_XGBR] trial 20/100   best CV objective = 0.4408   (16 s)
-   [T_XGBR] trial 30/100   best CV objective = 0.4408   (18 s)
-   [T_XGBR] trial 40/100   best CV objective = 0.4408   (19 s)
-   [T_XGBR] trial 50/100   best CV objective = 0.4408   (20 s)
-   [T_XGBR] trial 60/100   best CV objective = 0.4408   (22 s)
-   [T_XGBR] trial 70/100   best CV objective = 0.4427   (24 s)
-   [T_XGBR] trial 80/100   best CV objective = 0.4427   (25 s)
-   [T_XGBR] trial 90/100   best CV objective = 0.4443   (27 s)
-   [T_XGBR] trial 100/100   best CV objective = 0.4443   (28 s)
-[T_XGBR] best CV objective = 0.4443   params = {'n_estimators': 86, 'learning_rate': 0.04659011124380223, 'max_depth': 7, 'min_child_weight': 3, 'subsample': 0.43489263249834526, 'colsample_bytree': 0.5661822758470848, 'reg_alpha': 3.338829270340857, 'reg_lambda': 0.8366259526389047}
+   [T_XGBR] trial 10/100   best CV objective = 0.3757   (11 s)
+   [T_XGBR] trial 20/100   best CV objective = 0.4346   (16 s)
+   [T_XGBR] trial 30/100   best CV objective = 0.4346   (18 s)
+   [T_XGBR] trial 40/100   best CV objective = 0.4346   (19 s)
+   [T_XGBR] trial 50/100   best CV objective = 0.4346   (21 s)
+   [T_XGBR] trial 60/100   best CV objective = 0.4346   (22 s)
+   [T_XGBR] trial 70/100   best CV objective = 0.4346   (24 s)
+   [T_XGBR] trial 80/100   best CV objective = 0.4380   (26 s)
+   [T_XGBR] trial 90/100   best CV objective = 0.4380   (27 s)
+   [T_XGBR] trial 100/100   best CV objective = 0.4380   (29 s)
+[T_XGBR] best CV objective = 0.4380   params = {'n_estimators': 91, 'learning_rate': 0.046135690989277486, 'max_depth': 7, 'min_child_weight': 3, 'subsample': 0.3934348698085628, 'colsample_bytree': 0.6704825041613804, 'reg_alpha': 3.633728652711731, 'reg_lambda': 1.5185338508459836}
 --- XGBR  (T)
-train: R2 score for predicting T =  0.743
-test : R2 score for predicting T =  0.695
-CV   : R2 score for predicting T =  0.334   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.054 |  gap train-CV = 0.409
+train: R2 score for predicting T =  0.726
+test : R2 score for predicting T =  0.679
+CV   : R2 score for predicting T =  0.358   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.074 |  gap train-CV = 0.368
 [T_GBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [T_GBR] trial 10/100   best CV objective = 0.3868   (8 s)
-   [T_GBR] trial 20/100   best CV objective = 0.3868   (14 s)
-   [T_GBR] trial 30/100   best CV objective = 0.3880   (20 s)
-   [T_GBR] trial 40/100   best CV objective = 0.3975   (24 s)
-   [T_GBR] trial 50/100   best CV objective = 0.4092   (25 s)
-   [T_GBR] trial 60/100   best CV objective = 0.4285   (28 s)
-   [T_GBR] trial 70/100   best CV objective = 0.4285   (30 s)
-   [T_GBR] trial 80/100   best CV objective = 0.4285   (32 s)
-   [T_GBR] trial 90/100   best CV objective = 0.4285   (34 s)
-   [T_GBR] trial 100/100   best CV objective = 0.4285   (36 s)
-[T_GBR] best CV objective = 0.4285   params = {'loss': 'squared_error', 'n_estimators': 53, 'learning_rate': 0.11437760736158686, 'max_depth': 1, 'min_samples_leaf': 7, 'subsample': 0.6164528445768059, 'max_features': None}
+   [T_GBR] trial 10/100   best CV objective = 0.3722   (8 s)
+   [T_GBR] trial 20/100   best CV objective = 0.3722   (13 s)
+   [T_GBR] trial 30/100   best CV objective = 0.3821   (21 s)
+   [T_GBR] trial 40/100   best CV objective = 0.3859   (26 s)
+   [T_GBR] trial 50/100   best CV objective = 0.3895   (30 s)
+   [T_GBR] trial 60/100   best CV objective = 0.4027   (35 s)
+   [T_GBR] trial 70/100   best CV objective = 0.4027   (39 s)
+   [T_GBR] trial 80/100   best CV objective = 0.4027   (43 s)
+   [T_GBR] trial 90/100   best CV objective = 0.4037   (48 s)
+   [T_GBR] trial 100/100   best CV objective = 0.4037   (52 s)
+[T_GBR] best CV objective = 0.4037   params = {'loss': 'squared_error', 'n_estimators': 170, 'learning_rate': 0.021596386461800558, 'max_depth': 2, 'min_samples_leaf': 7, 'subsample': 0.6060812273969358, 'max_features': None}
 --- GBR  (T)
-train: R2 score for predicting T =  0.679
-test : R2 score for predicting T =  0.713
-CV   : R2 score for predicting T =  0.351   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = -0.052 |  gap train-CV = 0.328
+train: R2 score for predicting T =  0.672
+test : R2 score for predicting T =  0.693
+CV   : R2 score for predicting T =  0.388   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.046 |  gap train-CV = 0.284
 [T_RF] Bayesian optimisation (Optuna TPE): 100 trials
-   [T_RF] trial 10/100   best CV objective = 0.3884   (25 s)
-   [T_RF] trial 20/100   best CV objective = 0.3923   (54 s)
-   [T_RF] trial 30/100   best CV objective = 0.3946   (90 s)
-   [T_RF] trial 40/100   best CV objective = 0.3946   (123 s)
-   [T_RF] trial 50/100   best CV objective = 0.3946   (150 s)
-   [T_RF] trial 60/100   best CV objective = 0.3946   (182 s)
-   [T_RF] trial 70/100   best CV objective = 0.3972   (214 s)
-   [T_RF] trial 80/100   best CV objective = 0.3978   (246 s)
-   [T_RF] trial 90/100   best CV objective = 0.3978   (275 s)
-   [T_RF] trial 100/100   best CV objective = 0.4035   (295 s)
-[T_RF] best CV objective = 0.4035   params = {'n_estimators': 166, 'max_depth': 6, 'min_samples_leaf': 2, 'min_samples_split': 6, 'max_features': 0.7, 'bootstrap': True}
+   [T_RF] trial 10/100   best CV objective = 0.3825   (27 s)
+   [T_RF] trial 20/100   best CV objective = 0.3852   (55 s)
+   [T_RF] trial 30/100   best CV objective = 0.3871   (92 s)
+   [T_RF] trial 40/100   best CV objective = 0.3871   (126 s)
+   [T_RF] trial 50/100   best CV objective = 0.3936   (159 s)
+   [T_RF] trial 60/100   best CV objective = 0.3936   (180 s)
+   [T_RF] trial 70/100   best CV objective = 0.3936   (201 s)
+   [T_RF] trial 80/100   best CV objective = 0.3936   (219 s)
+   [T_RF] trial 90/100   best CV objective = 0.3936   (243 s)
+   [T_RF] trial 100/100   best CV objective = 0.3936   (269 s)
+[T_RF] best CV objective = 0.3936   params = {'n_estimators': 336, 'max_depth': 12, 'min_samples_leaf': 2, 'min_samples_split': 6, 'max_features': 1.0, 'bootstrap': True}
 --- RF  (T)
-train: R2 score for predicting T =  0.737
-test : R2 score for predicting T =  0.706
+train: R2 score for predicting T =  0.739
+test : R2 score for predicting T =  0.691
 CV   : R2 score for predicting T =  0.328   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = -0.321 |  gap train-CV = 0.409
+       classic cv5 (mean of 5 fold-R2, only for comparison) = -0.318 |  gap train-CV = 0.412
       r2_train  r2_test  r2_cv  gap_train_cv  r2_cv5_classic  mae_train  mae_test   mae_cv
-XGBR     0.743    0.695  0.334         0.409           0.054     86.455   119.900  144.612
-GBR      0.679    0.713  0.351         0.328          -0.052    110.561   116.525  157.460
-RF       0.737    0.706  0.328         0.409          -0.321     89.253   124.827  146.680
+XGBR     0.726    0.679  0.358         0.368           0.074     90.422   116.449  144.241
+GBR      0.672    0.693  0.388         0.284           0.046    106.454   118.074  148.067
+RF       0.739    0.691  0.328         0.412          -0.318     86.985   135.191  144.602
 Model chosen by the selection rule for T: GBR
-Optimized parameters: [2.93839836 0.75204654]
+Optimized parameters: [2.99420488 0.74968543]
 train: 67  test: 17
 [K_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [K_XGBR] trial 10/100   best CV objective = 0.7754   (2 s)
-   [K_XGBR] trial 20/100   best CV objective = 0.7847   (7 s)
-   [K_XGBR] trial 30/100   best CV objective = 0.7931   (12 s)
-   [K_XGBR] trial 40/100   best CV objective = 0.7931   (16 s)
-   [K_XGBR] trial 50/100   best CV objective = 0.7931   (19 s)
-   [K_XGBR] trial 60/100   best CV objective = 0.7945   (23 s)
-   [K_XGBR] trial 70/100   best CV objective = 0.7991   (27 s)
-   [K_XGBR] trial 80/100   best CV objective = 0.7991   (31 s)
-   [K_XGBR] trial 90/100   best CV objective = 0.8007   (35 s)
-   [K_XGBR] trial 100/100   best CV objective = 0.8007   (39 s)
-[K_XGBR] best CV objective = 0.8007   params = {'n_estimators': 599, 'learning_rate': 0.059997722306720375, 'max_depth': 2, 'min_child_weight': 3, 'subsample': 0.4091571061629237, 'colsample_bytree': 0.8796420222240467, 'reg_alpha': 0.1638583096472641, 'reg_lambda': 11.907738734806248}
+   [K_XGBR] trial 10/100   best CV objective = 0.7810   (2 s)
+   [K_XGBR] trial 20/100   best CV objective = 0.7956   (7 s)
+   [K_XGBR] trial 30/100   best CV objective = 0.8032   (9 s)
+   [K_XGBR] trial 40/100   best CV objective = 0.8043   (11 s)
+   [K_XGBR] trial 50/100   best CV objective = 0.8043   (13 s)
+   [K_XGBR] trial 60/100   best CV objective = 0.8043   (16 s)
+   [K_XGBR] trial 70/100   best CV objective = 0.8051   (17 s)
+   [K_XGBR] trial 80/100   best CV objective = 0.8051   (19 s)
+   [K_XGBR] trial 90/100   best CV objective = 0.8051   (20 s)
+   [K_XGBR] trial 100/100   best CV objective = 0.8051   (22 s)
+[K_XGBR] best CV objective = 0.8051   params = {'n_estimators': 158, 'learning_rate': 0.028846596374699635, 'max_depth': 4, 'min_child_weight': 3, 'subsample': 0.48082078568366954, 'colsample_bytree': 0.5833421230291687, 'reg_alpha': 0.006978269400281229, 'reg_lambda': 0.31530441533971354}
 --- XGBR  (K)
-train: R2 score for predicting K =  0.964
-test : R2 score for predicting K =  0.871
-CV   : R2 score for predicting K =  0.782   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.838 |  gap train-CV = 0.182
+train: R2 score for predicting K =  0.946
+test : R2 score for predicting K =  0.861
+CV   : R2 score for predicting K =  0.783   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.834 |  gap train-CV = 0.164
 [K_GBR] Bayesian optimisation (Optuna TPE): 100 trials
-   [K_GBR] trial 10/100   best CV objective = 0.7709   (9 s)
-   [K_GBR] trial 20/100   best CV objective = 0.7709   (13 s)
-   [K_GBR] trial 30/100   best CV objective = 0.7797   (19 s)
-   [K_GBR] trial 40/100   best CV objective = 0.7873   (24 s)
-   [K_GBR] trial 50/100   best CV objective = 0.7879   (28 s)
-   [K_GBR] trial 60/100   best CV objective = 0.7886   (31 s)
-   [K_GBR] trial 70/100   best CV objective = 0.7886   (35 s)
-   [K_GBR] trial 80/100   best CV objective = 0.7896   (38 s)
-   [K_GBR] trial 90/100   best CV objective = 0.7896   (42 s)
-   [K_GBR] trial 100/100   best CV objective = 0.7896   (45 s)
-[K_GBR] best CV objective = 0.7896   params = {'loss': 'squared_error', 'n_estimators': 161, 'learning_rate': 0.07251725647761434, 'max_depth': 1, 'min_samples_leaf': 7, 'subsample': 0.6516694153348577, 'max_features': None}
+   [K_GBR] trial 10/100   best CV objective = 0.7722   (8 s)
+   [K_GBR] trial 20/100   best CV objective = 0.7722   (14 s)
+   [K_GBR] trial 30/100   best CV objective = 0.7852   (18 s)
+   [K_GBR] trial 40/100   best CV objective = 0.7852   (25 s)
+   [K_GBR] trial 50/100   best CV objective = 0.7919   (30 s)
+   [K_GBR] trial 60/100   best CV objective = 0.7931   (36 s)
+   [K_GBR] trial 70/100   best CV objective = 0.7931   (41 s)
+   [K_GBR] trial 80/100   best CV objective = 0.7938   (46 s)
+   [K_GBR] trial 90/100   best CV objective = 0.7938   (51 s)
+   [K_GBR] trial 100/100   best CV objective = 0.7941   (57 s)
+[K_GBR] best CV objective = 0.7941   params = {'loss': 'squared_error', 'n_estimators': 199, 'learning_rate': 0.024566025084505262, 'max_depth': 1, 'min_samples_leaf': 3, 'subsample': 0.6033787883441268, 'max_features': None}
 --- GBR  (K)
-train: R2 score for predicting K =  0.92
-test : R2 score for predicting K =  0.907
-CV   : R2 score for predicting K =  0.76   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.785 |  gap train-CV = 0.16
+train: R2 score for predicting K =  0.938
+test : R2 score for predicting K =  0.908
+CV   : R2 score for predicting K =  0.778   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.814 |  gap train-CV = 0.161
 [K_RF] Bayesian optimisation (Optuna TPE): 100 trials
-   [K_RF] trial 10/100   best CV objective = 0.7670   (27 s)
-   [K_RF] trial 20/100   best CV objective = 0.7670   (54 s)
-   [K_RF] trial 30/100   best CV objective = 0.7763   (75 s)
-   [K_RF] trial 40/100   best CV objective = 0.7763   (95 s)
-   [K_RF] trial 50/100   best CV objective = 0.7763   (112 s)
-   [K_RF] trial 60/100   best CV objective = 0.7763   (131 s)
-   [K_RF] trial 70/100   best CV objective = 0.7763   (151 s)
-   [K_RF] trial 80/100   best CV objective = 0.7763   (169 s)
-   [K_RF] trial 90/100   best CV objective = 0.7834   (183 s)
-   [K_RF] trial 100/100   best CV objective = 0.7834   (201 s)
-[K_RF] best CV objective = 0.7834   params = {'n_estimators': 167, 'max_depth': 12, 'min_samples_leaf': 2, 'min_samples_split': 4, 'max_features': 1.0, 'bootstrap': True}
+   [K_RF] trial 10/100   best CV objective = 0.7693   (26 s)
+   [K_RF] trial 20/100   best CV objective = 0.7693   (54 s)
+   [K_RF] trial 30/100   best CV objective = 0.7779   (74 s)
+   [K_RF] trial 40/100   best CV objective = 0.7779   (100 s)
+   [K_RF] trial 50/100   best CV objective = 0.7783   (125 s)
+   [K_RF] trial 60/100   best CV objective = 0.7783   (147 s)
+   [K_RF] trial 70/100   best CV objective = 0.7783   (170 s)
+   [K_RF] trial 80/100   best CV objective = 0.7783   (194 s)
+   [K_RF] trial 90/100   best CV objective = 0.7783   (214 s)
+   [K_RF] trial 100/100   best CV objective = 0.7787   (238 s)
+[K_RF] best CV objective = 0.7787   params = {'n_estimators': 390, 'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 3, 'max_features': 1.0, 'bootstrap': True}
 --- RF  (K)
-train: R2 score for predicting K =  0.935
-test : R2 score for predicting K =  0.863
-CV   : R2 score for predicting K =  0.777   (pooled out-of-fold, repeated 5-fold)
-       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.822 |  gap train-CV = 0.158
+train: R2 score for predicting K =  0.938
+test : R2 score for predicting K =  0.862
+CV   : R2 score for predicting K =  0.769   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.821 |  gap train-CV = 0.169
       r2_train  r2_test  r2_cv  gap_train_cv  r2_cv5_classic  mae_train  mae_test  mae_cv
-XGBR     0.964    0.871  0.782         0.182           0.838     17.620    51.334  49.683
-GBR      0.920    0.907  0.760         0.160           0.785     32.692    51.924  60.615
-RF       0.935    0.863  0.777         0.158           0.822     24.137    51.644  49.631
+XGBR     0.946    0.861  0.783         0.164           0.834     22.822    52.608  48.981
+GBR      0.938    0.908  0.778         0.161           0.814     31.227    44.481  52.002
+RF       0.938    0.862  0.769         0.169           0.821     24.080    51.484  50.971
 Model chosen by the selection rule for K: XGBR
                                            criterion stage chosen  r2_train  r2_test    r2_cv  r2_cv5_classic  gap_train_cv   mae_test
                MAIN: gap(train-CV)<=0.2, then max CV     C    GBR  0.902930 0.493360 0.592936        0.738035      0.309994 520.287484
@@ -127,25 +127,25 @@ Model chosen by the selection rule for K: XGBR
                       max min(test, CV)  [uses test]     C     RF  0.851544 0.526172 0.520862        0.630990      0.330682 549.419768
 min of max(gap train-test, gap train-CV) [uses test]     C     RF  0.851544 0.526172 0.520862        0.630990      0.330682 549.419768
             max test  [NOT valid: selection on test]     C     RF  0.851544 0.526172 0.520862        0.630990      0.330682 549.419768
-               MAIN: gap(train-CV)<=0.2, then max CV     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-               MAIN: gap(train-CV)<=0.2, then max CV     K   XGBR  0.964302 0.871342 0.782253        0.837558      0.182050  51.333888
-                     gap(train-CV)<=0.1, then max CV     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-                     gap(train-CV)<=0.1, then max CV     K     RF  0.935085 0.862683 0.776729        0.821523      0.158356  51.643599
-                     gap(train-CV)<=0.3, then max CV     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-                     gap(train-CV)<=0.3, then max CV     K   XGBR  0.964302 0.871342 0.782253        0.837558      0.182050  51.333888
-                                max CV (no gap rule)     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-                                max CV (no gap rule)     K   XGBR  0.964302 0.871342 0.782253        0.837558      0.182050  51.333888
-                                   min gap(train-CV)     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-                                   min gap(train-CV)     K     RF  0.935085 0.862683 0.776729        0.821523      0.158356  51.643599
-           max classic cv5 (as in the old notebooks)     T   XGBR  0.743434 0.694938 0.334047        0.053692      0.409387 119.900033
-           max classic cv5 (as in the old notebooks)     K   XGBR  0.964302 0.871342 0.782253        0.837558      0.182050  51.333888
-                                 max CV on log scale     T     RF  0.737112 0.706441 0.327754       -0.321318      0.409359 124.827230
-                                 max CV on log scale     K     RF  0.935085 0.862683 0.776729        0.821523      0.158356  51.643599
-                                          min CV MAE     T   XGBR  0.743434 0.694938 0.334047        0.053692      0.409387 119.900033
-                                          min CV MAE     K     RF  0.935085 0.862683 0.776729        0.821523      0.158356  51.643599
-                      max min(test, CV)  [uses test]     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-                      max min(test, CV)  [uses test]     K   XGBR  0.964302 0.871342 0.782253        0.837558      0.182050  51.333888
-min of max(gap train-test, gap train-CV) [uses test]     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-min of max(gap train-test, gap train-CV) [uses test]     K     RF  0.935085 0.862683 0.776729        0.821523      0.158356  51.643599
-            max test  [NOT valid: selection on test]     T    GBR  0.679053 0.712816 0.350962       -0.052200      0.328091 116.524824
-            max test  [NOT valid: selection on test]     K    GBR  0.919777 0.907393 0.759753        0.784703      0.160024  51.924126
+               MAIN: gap(train-CV)<=0.2, then max CV     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+               MAIN: gap(train-CV)<=0.2, then max CV     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+                     gap(train-CV)<=0.1, then max CV     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+                     gap(train-CV)<=0.1, then max CV     K    GBR  0.938405 0.908237 0.777894        0.814065      0.160511  44.481012
+                     gap(train-CV)<=0.3, then max CV     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+                     gap(train-CV)<=0.3, then max CV     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+                                max CV (no gap rule)     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+                                max CV (no gap rule)     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+                                   min gap(train-CV)     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+                                   min gap(train-CV)     K    GBR  0.938405 0.908237 0.777894        0.814065      0.160511  44.481012
+           max classic cv5 (as in the old notebooks)     T   XGBR  0.725930 0.678725 0.357695        0.073751      0.368234 116.448752
+           max classic cv5 (as in the old notebooks)     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+                                 max CV on log scale     T     RF  0.739388 0.691113 0.327632       -0.318198      0.411756 135.191264
+                                 max CV on log scale     K     RF  0.938213 0.862086 0.769251        0.821051      0.168962  51.483728
+                                          min CV MAE     T   XGBR  0.725930 0.678725 0.357695        0.073751      0.368234 116.448752
+                                          min CV MAE     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+                      max min(test, CV)  [uses test]     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+                      max min(test, CV)  [uses test]     K   XGBR  0.946232 0.860758 0.782673        0.834468      0.163560  52.608048
+min of max(gap train-test, gap train-CV) [uses test]     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+min of max(gap train-test, gap train-CV) [uses test]     K    GBR  0.938405 0.908237 0.777894        0.814065      0.160511  44.481012
+            max test  [NOT valid: selection on test]     T    GBR  0.672093 0.693449 0.388169        0.045608      0.283924 118.073813
+            max test  [NOT valid: selection on test]     K    GBR  0.938405 0.908237 0.777894        0.814065      0.160511  44.481012

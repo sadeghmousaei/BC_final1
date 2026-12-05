@@ -2,17 +2,17 @@
  "tag": "a_XGBR",
  "family": "XGBR",
  "best_params": {
-  "n_estimators": 794,
-  "learning_rate": 0.11359019422357311,
+  "n_estimators": 1170,
+  "learning_rate": 0.05897487876495596,
   "max_depth": 9,
   "min_child_weight": 1,
-  "subsample": 0.5066001417111753,
-  "colsample_bytree": 0.563630756077061,
-  "reg_alpha": 0.3604185515550287,
-  "reg_lambda": 1.468209982475655
+  "subsample": 0.6201582708655166,
+  "colsample_bytree": 0.5748591551812817,
+  "reg_alpha": 0.2861637272783536,
+  "reg_lambda": 11.815500862426733
  },
- "best_value": 0.6654744253337523,
+ "best_value": 0.6897951644298155,
  "n_trials": 100,
- "seconds": 45.0,
- "fingerprint": "99d4d60c892b327720c57ea86839df11"
+ "seconds": 62.4,
+ "fingerprint": "8c86c5feb3db7d99da69318b86f52ed6"
 }

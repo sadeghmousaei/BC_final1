@@ -3,15 +3,15 @@
  "family": "GBR",
  "best_params": {
   "loss": "squared_error",
-  "n_estimators": 241,
-  "learning_rate": 0.016235349933474703,
+  "n_estimators": 154,
+  "learning_rate": 0.033296239660906335,
   "max_depth": 3,
   "min_samples_leaf": 2,
-  "subsample": 0.7765586696591064,
+  "subsample": 0.9367844542072753,
   "max_features": null
  },
- "best_value": 0.623798208104716,
+ "best_value": 0.6440890266329103,
  "n_trials": 100,
- "seconds": 67.7,
- "fingerprint": "34ae4beee331a6bb91b0001bc3964e4c"
+ "seconds": 53.5,
+ "fingerprint": "3e88ca4d2e575be289d542f11400ecff"
 }
