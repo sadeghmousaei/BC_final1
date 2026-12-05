@@ -11,6 +11,7 @@ For every dataset folder  <ds> = pb / cd / all  it runs
     Step 1                                         (only once; skipped if its results exist)
     for every variant (plain, log):
         Step 2 (Gompertz), Step 3 (Dose-Response)  -> <ds>/run_<variant>/
+        observed_points_metrics.py  curves against the raw experimental points (R2, MAE, RMSE)
         curve_metrics.py        fair curve accuracy (same time grid for every curve, MAE of C/C0, breakthrough/exhaustion-time errors)
         repeated_splits.py      the final models on 100 random 80/20 splits (no new search): median and IQR of R2
         SHAP figures + mean|SHAP| tables           -> <ds>/run_<variant>/shap/   (made inside Step 2/3)
@@ -138,6 +139,7 @@ def main():
                 ok = run_nb(vdir, folder, s, tag, {'BC_VARIANT': v})
             if ok:
                 run(HERE, [sys.executable, 'curve_metrics.py', folder], f'{ds}/run_{v}/curve_metrics', f'curve_metrics_{ds}_{v}')
+                run(HERE, [sys.executable, 'observed_points_metrics.py', folder], f'{ds}/run_{v}/observed_points', f'observed_points_{ds}_{v}')
                 shutil.copy(os.path.join(HERE, 'repeated_splits.py'), os.path.join(vdir, 'repeated_splits.py'))
                 run(vdir, [sys.executable, '-u', 'repeated_splits.py'], f'{ds}/run_{v}/repeated_splits', 'repeated_splits', {'BC_VARIANT': v})
             # a copy of the Step 1 results inside the variant folder (everything of one run in one place)
